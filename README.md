@@ -1,5 +1,3 @@
-# wrms_frontend
-
 /src
  ├── api/
  │    ├── auth.api.js
